@@ -1,0 +1,17 @@
+{
+  "name": "flawless-dm-ses-botu",
+  "version": "1.0.0",
+  "description": "Flawless Discord DM ve 7/24 ses botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.17.0",
+    "discord.js": "^14.16.3",
+    "libsodium-wrappers": "^0.7.15"
+  }
+}
